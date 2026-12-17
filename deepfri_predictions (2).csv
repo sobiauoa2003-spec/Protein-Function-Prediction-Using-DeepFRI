@@ -1,0 +1,12 @@
+protein_id,go_term,score,function_name
+query_prot,GO:0008233,0.99832,peptidase activity
+query_prot,GO:0070011,0.99739,"peptidase activity, acting on L-amino acid peptides"
+query_prot,GO:0140096,0.99608,"catalytic activity, acting on a protein"
+query_prot,GO:0008238,0.97802,exopeptidase activity
+query_prot,GO:0008237,0.88773,metallopeptidase activity
+query_prot,GO:0004177,0.71544,aminopeptidase activity
+query_prot,GO:0008235,0.57547,metalloexopeptidase activity
+query_prot,GO:0046914,0.33852,transition metal ion binding
+query_prot,GO:0004180,0.2587,carboxypeptidase activity
+query_prot,GO:0008270,0.23033,zinc ion binding
+query_prot,GO:0030145,0.10654,manganese ion binding
